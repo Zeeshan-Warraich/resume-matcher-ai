@@ -1,0 +1,19 @@
+
+{
+  "weights": {
+    "mandatory_skill_coverage": 0.55,
+    "preferred_skill_coverage": 0.20,
+    "text_similarity_cosine": 0.15,
+    "experience_alignment": 0.10
+  },
+  "guardrails": {
+    "minimum_mandatory_coverage": 0.50,
+    "maximum_final_score": 55.0
+  },
+  "experience": {
+    "unknown_alignment_score": 50.0,
+    "exact_match_score": 100.0,
+    "experienced_candidate_for_fresh_role": 100.0,
+    "fresh_candidate_for_experienced_role": 0.0
+  }
+}
